@@ -1,0 +1,23 @@
+
+json: import "json.viro"
+
+test: fn [tests] [
+  foreach --with-index 'i tests [name code] [
+    print [name "..."]
+    f: fn [] code
+    f
+  ]
+]
+
+test [
+  "should parse simple integer" [
+    result: json.parse "42"
+    print result
+  ]
+
+  "foo" [
+  ]
+]
+
+
+
